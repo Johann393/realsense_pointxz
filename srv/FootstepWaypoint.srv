@@ -1,0 +1,12 @@
+# Requisição (vazia — só pede o cálculo)
+---
+
+# Resposta (valores dos dois waypoints)
+float32 left_x
+float32 left_y
+float32 left_z
+float32 right_x
+float32 right_y
+float32 right_z
+bool success
+string message

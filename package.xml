@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>realsense_pointxz</name>
+  <version>0.0.1</version>
+  <description>Pacote para processamento de nuvem de pontos da RealSense e ajuste de plano com RANSAC</description>
+
+  <maintainer email="thomas@meuemail.com">Thomas Gomes</maintainer>
+  <license>MIT</license>
+
+  <!-- Dependência essencial do catkin -->
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <!-- Dependências de build -->
+  <build_depend>rospy</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>message_generation</build_depend>
+
+  <!-- Dependências exportadas -->
+  <build_export_depend>rospy</build_export_depend>
+  <build_export_depend>sensor_msgs</build_export_depend>
+  <build_export_depend>std_msgs</build_export_depend>
+
+  <!-- Dependências de execução -->
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>message_runtime</exec_depend>
+
+  <export>
+  </export>
+
+  
+</package>
+
